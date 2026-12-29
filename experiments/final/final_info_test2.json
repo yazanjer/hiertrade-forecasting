@@ -1,0 +1,35 @@
+{
+ "phase": "test2",
+ "n_nodes": 227,
+ "n_bottom": 203,
+ "tuned_on": "test",
+ "weights": {
+  "national": {
+   "Q-FM-c2-cov-xl": 0.0,
+   "Q-AutoETS": 0.0,
+   "Q-AutoARIMA": 0.7,
+   "Q-SeasonalNaive": 0.3
+  },
+  "partner": {
+   "Q-FM-c2-cov-xl": 0.2,
+   "Q-AutoETS": 0.4,
+   "Q-AutoARIMA": 0.2,
+   "Q-SeasonalNaive": 0.2
+  },
+  "bottom": {
+   "Q-FM-c2-cov-xl": 0.6,
+   "Q-AutoETS": 0.3,
+   "Q-AutoARIMA": 0.0,
+   "Q-SeasonalNaive": 0.1
+  }
+ },
+ "kappa": 0.3,
+ "kappa_grid_all_mase": {
+  "1.0": 1.0612570097040566,
+  "0.3": 1.0577756290105602,
+  "0.1": 1.0581990274610555,
+  "0.03": 1.0598401780558488,
+  "0.01": 1.0607761060916512,
+  "0.001": 1.0613061648245459
+ }
+}

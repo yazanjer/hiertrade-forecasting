@@ -1,0 +1,18 @@
+{
+ "seed_mean_mase": {
+  "c2-ftxl-full": [
+   1.0414270678935504,
+   1.0398432672687976,
+   1.0376042136860069,
+   1.0369089018857824,
+   1.035821666139309
+  ]
+ },
+ "files": [
+  "fc_test_c2-ftxl-full-s0.parquet",
+  "fc_test_c2-ftxl-full-s1.parquet",
+  "fc_test_c2-ftxl-full-s2.parquet",
+  "fc_test_c2-ftxl-full-s3.parquet",
+  "fc_test_c2-ftxl-full-s4.parquet"
+ ]
+}
